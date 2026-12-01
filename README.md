@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057B8,100:00C6FF&height=200&section=header&text=AMIN%20MAHTAOUI&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Technology%20%7C%20Cybersecurity&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057B8,100:00C6FF&height=200&section=header&text=MOHAMED%AMIN%20MAHTAOUI&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Technology%20%7C%20Cybersecurity&descAlignY=60&descSize=16" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Hello+World!+%F0%9F%91%8B;MI+Student+at+FSBM;Python+%7C+Linux+%7C+Cybersecurity;Exploring+the+World+of+Technology" />
 
