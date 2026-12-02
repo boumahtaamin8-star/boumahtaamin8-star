@@ -75,13 +75,7 @@ I'm passionate about technology, programming, and cybersecurity. I enjoy explori
 
 <div align="center">
 
-### 📊 GitHub Statistics
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=boumahtaamin8-star&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boumahtaamin8-star&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
 
 ### 💬 Let's Connect
 
